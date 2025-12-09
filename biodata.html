@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bio-Data</title>
+
+    <!-- PROFESSIONAL INTERNAL CSS -->
+    <style>
+        /* ===== GLOBAL ===== */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #eef1f5;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: linear-gradient(120deg, #1f1f1f, #3d3d3d);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            letter-spacing: 1px;
+            font-size: 28px;
+            text-transform: uppercase;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* ===== NAVIGATION BAR ===== */
+        nav {
+            background: #2d2d2d;
+            padding: 12px;
+            text-align: center;
+            box-shadow: 0px 3px 10px rgba(0,0,0,0.2);
+        }
+
+        nav a {
+            color: #ddd;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s ease-in-out;
+        }
+
+        nav a:hover {
+            color: #ffdf4f;
+            transform: scale(1.1);
+        }
+
+        /* ===== MAIN CONTENT BOX ===== */
+        .content {
+            background: white;
+            padding: 35px;
+            margin: 40px auto;
+            max-width: 900px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Fade-in animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ===== HEADINGS ===== */
+        h2 {
+            color: #333;
+            font-size: 26px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #444;
+            margin-top: 25px;
+            font-size: 20px;
+            border-left: 4px solid #3d3d3d;
+            padding-left: 10px;
+        }
+
+        /* ===== TEXT ===== */
+        p {
+            color: #555;
+            font-size: 15.5px;
+            margin: 8px 0;
+        }
+
+        /* ===== LISTS ===== */
+        ul {
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            color: #333;
+            font-size: 15.5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>My Bio-Data</h1>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-Data</a>
+    </nav>
+
+    <!-- Main Content -->
+    <section class="content">
+        <h2>Personal Information</h2>
+
+        <p><b>Name:</b> Rhea Manjunath</p>
+        <p><b>Father's Name:</b> _________</p>
+        <p><b>Date of Birth:</b> DD/MM/YYYY</p>
+        <p><b>Gender:</b> Female</p>
+        <p><b>Religion:</b> _________</p>
+        <p><b>Nationality:</b> Indian</p>
+        <p><b>Address:</b> Bangalore, India</p>
+
+        <h3>Languages Known</h3>
+        <ul>
+            <li>English</li>
+            <li>Kannada</li>
+            <li>Hindi</li>
+        </ul>
+
+        <h3>Hobbies</h3>
+        <ul>
+            <li>Dancing</li>
+            <li>Basketball</li>
+            <li>Swimming</li>
+            <li>Singing</li>
+        </ul>
+    </section>
+</body>
+</html>
